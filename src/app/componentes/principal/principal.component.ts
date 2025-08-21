@@ -13,7 +13,6 @@ export class PrincipalComponent {
   modalLogin: boolean = false;
   modalRegister: boolean = false;
   modalUpdated: boolean = false;
-
   smsErrorPass: string = "";
 
   newUser: any = {};
@@ -45,14 +44,12 @@ export class PrincipalComponent {
   abrirModalRegister() {
     this.newUser = { nombre: '', email: '', password: '', edad: null, sexo: '' };
     this.modalRegister = true;
-
     this.smsErrorPass = "";
   }
 
   abriModalUpdated(usuario: any) {
     this.newUser = { ...usuario };
     this.modalUpdated = true;
-
     this.smsErrorPass = "";
   }
 
